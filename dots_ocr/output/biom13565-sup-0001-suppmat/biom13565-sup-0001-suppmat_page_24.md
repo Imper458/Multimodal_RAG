@@ -1,0 +1,5 @@
+Biometrics, 000 000 000
+
+Web Table 1: Comparison results of the proposed method and the Mid-EM method, including the empirical biases (EmpBias) and empirical standard errors (EmpSE).
+
+<table><thead><tr><th></th><th colspan="2">Proposed method</th><th colspan="2">Mid-EM</th></tr><tr><th></th><th>EmpBias</th><th>EmpSE</th><th>EmpBias</th><th>EmpSE</th></tr></thead><tbody><tr><td colspan="5"><em>Proportional hazards</em></td></tr><tr><td>β̂<sub>2</sub></td><td>0.005</td><td>0.257</td><td>-0.127</td><td>0.187</td></tr><tr><td>γ̂<sub>21</sub></td><td>0.016</td><td>0.240</td><td>-0.108</td><td>0.211</td></tr><tr><td>γ̂<sub>22</sub></td><td>-0.046</td><td>0.436</td><td>0.098</td><td>0.337</td></tr><tr><td colspan="5"><em>Proportional odds</em></td></tr><tr><td>β̂<sub>2</sub></td><td>0.002</td><td>0.396</td><td>-0.082</td><td>0.339</td></tr><tr><td>γ̂<sub>21</sub></td><td>-0.002</td><td>0.406</td><td>-0.090</td><td>0.338</td></tr><tr><td>γ̂<sub>22</sub></td><td>-0.036</td><td>0.708</td><td>0.064</td><td>0.539</td></tr></tbody></table>
